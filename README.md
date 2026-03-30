@@ -12,6 +12,10 @@ An MCP server for nearby place searches with IP-based location detection.
 - **Google Places Integration**: Searches for nearby places based on keywords and optional type filters
 - **Simple Interface**: Single tool endpoint with customizable radius
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/kukapay-nearby-search-mcp).
+
 ## Requirements
 
 - Python 3.10+
